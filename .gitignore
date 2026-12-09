@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+~$*.xlsx
+~$*.csv
+data/raw/covid_data.csv
+data/processed/covid_cleaned.csv
+data/processed/covid_mysql.csv
