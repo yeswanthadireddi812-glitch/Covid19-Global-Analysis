@@ -196,3 +196,11 @@ GitHub: \[yeswanthadireddi812-glitch](https://github.com/yeswanthadireddi812-gli
 
 \[COVID19-Global-Analysis](https://github.com/yeswanthadireddi812-glitch/Covid19-Global-Analysis)
 
+
+
+\## Power BI Dashboard Preview
+
+
+
+!\[COVID-19 Power BI Dashboard](screenshots/powerbi\_dashboard.png)
+
